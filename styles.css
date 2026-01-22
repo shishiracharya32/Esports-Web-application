@@ -1,0 +1,451 @@
+/* UK E-Sports League - Custom Styles */
+
+/* Root Variables */
+:root {
+    --primary-color: #0d6efd;
+    --secondary-color: #6c757d;
+    --success-color: #198754;
+    --danger-color: #dc3545;
+    --warning-color: #ffc107;
+    --info-color: #0dcaf0;
+    --dark-bg: #0a0e27;
+    --card-bg: #1a1f3a;
+    --border-glow: rgba(13, 110, 253, 0.5);
+}
+
+/* Global Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 100%);
+    min-height: 100vh;
+    color: #ffffff;
+}
+
+/* Gaming Navigation Bar */
+.gaming-nav {
+    background: linear-gradient(90deg, rgba(13, 110, 253, 0.2) 0%, rgba(26, 31, 58, 0.9) 100%);
+    backdrop-filter: blur(10px);
+    border-bottom: 2px solid var(--border-glow);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.navbar-brand:hover {
+    transform: scale(1.05);
+    text-shadow: 0 0 10px var(--primary-color);
+}
+
+.nav-link {
+    transition: all 0.3s ease;
+    margin: 0 5px;
+}
+
+.nav-link:hover {
+    color: var(--info-color) !important;
+    transform: translateY(-2px);
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, #0d6efd 0%, #0dcaf0 100%);
+    padding-bottom: 100px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 2px,
+            rgba(255, 255, 255, 0.03) 2px,
+            rgba(255, 255, 255, 0.03) 4px
+        );
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.animate-fade-in {
+    animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Gaming Cards */
+.gaming-card {
+    background: linear-gradient(135deg, rgba(26, 31, 58, 0.95) 0%, rgba(10, 14, 39, 0.95) 100%);
+    border: 2px solid rgba(13, 110, 253, 0.3);
+    border-radius: 15px;
+    box-shadow: 
+        0 10px 30px rgba(0, 0, 0, 0.5),
+        0 0 20px rgba(13, 110, 253, 0.1);
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.gaming-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-color);
+    box-shadow: 
+        0 15px 40px rgba(0, 0, 0, 0.6),
+        0 0 30px rgba(13, 110, 253, 0.3);
+}
+
+.card-header {
+    border-bottom: 2px solid rgba(13, 110, 253, 0.3);
+    border-radius: 15px 15px 0 0 !important;
+}
+
+/* Hover Effects */
+.hover-effect {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.hover-effect:hover {
+    transform: translateY(-10px) scale(1.02);
+}
+
+/* Icon Wrapper */
+.icon-wrapper {
+    transition: all 0.3s ease;
+}
+
+.gaming-card:hover .icon-wrapper {
+    transform: scale(1.1) rotate(5deg);
+}
+
+/* Buttons */
+.btn {
+    border-radius: 10px;
+    padding: 12px 30px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #0d6efd 0%, #0dcaf0 100%);
+    box-shadow: 0 4px 15px rgba(13, 110, 253, 0.4);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #0dcaf0 0%, #0d6efd 100%);
+    box-shadow: 0 6px 20px rgba(13, 110, 253, 0.6);
+    transform: translateY(-2px);
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #198754 0%, #20c997 100%);
+    box-shadow: 0 4px 15px rgba(25, 135, 84, 0.4);
+}
+
+.btn-success:hover {
+    background: linear-gradient(135deg, #20c997 0%, #198754 100%);
+    box-shadow: 0 6px 20px rgba(25, 135, 84, 0.6);
+    transform: translateY(-2px);
+}
+
+.btn-warning {
+    background: linear-gradient(135deg, #ffc107 0%, #ffca2c 100%);
+    color: #000;
+    box-shadow: 0 4px 15px rgba(255, 193, 7, 0.4);
+}
+
+.btn-warning:hover {
+    background: linear-gradient(135deg, #ffca2c 0%, #ffc107 100%);
+    box-shadow: 0 6px 20px rgba(255, 193, 7, 0.6);
+    transform: translateY(-2px);
+    color: #000;
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #dc3545 0%, #e35d6a 100%);
+    box-shadow: 0 4px 15px rgba(220, 53, 69, 0.4);
+}
+
+.btn-danger:hover {
+    background: linear-gradient(135deg, #e35d6a 0%, #dc3545 100%);
+    box-shadow: 0 6px 20px rgba(220, 53, 69, 0.6);
+    transform: translateY(-2px);
+}
+
+/* Form Controls */
+.form-control {
+    background: rgba(26, 31, 58, 0.8);
+    border: 2px solid rgba(13, 110, 253, 0.3);
+    color: #ffffff;
+    border-radius: 10px;
+    padding: 12px 15px;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    background: rgba(26, 31, 58, 0.95);
+    border-color: var(--primary-color);
+    box-shadow: 0 0 15px rgba(13, 110, 253, 0.3);
+    color: #ffffff;
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.form-control:disabled {
+    background: rgba(26, 31, 58, 0.5);
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.form-check-input {
+    background-color: rgba(26, 31, 58, 0.8);
+    border: 2px solid rgba(13, 110, 253, 0.3);
+    width: 1.5em;
+    height: 1.5em;
+}
+
+.form-check-input:checked {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.form-label {
+    color: #ffffff;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* Tables */
+.table-dark {
+    background: rgba(26, 31, 58, 0.6);
+    color: #ffffff;
+}
+
+.table-dark thead {
+    background: linear-gradient(135deg, rgba(13, 110, 253, 0.3) 0%, rgba(13, 202, 240, 0.3) 100%);
+    border-bottom: 2px solid var(--primary-color);
+}
+
+.table-dark tbody tr {
+    transition: all 0.3s ease;
+    border-bottom: 1px solid rgba(13, 110, 253, 0.2);
+}
+
+.table-dark tbody tr:hover {
+    background: rgba(13, 110, 253, 0.1);
+    transform: scale(1.01);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Badges */
+.badge {
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+}
+
+/* Alerts */
+.alert {
+    border-radius: 10px;
+    border: 2px solid;
+    backdrop-filter: blur(10px);
+}
+
+.alert-success {
+    background: rgba(25, 135, 84, 0.2);
+    border-color: var(--success-color);
+    color: #75fb9b;
+}
+
+.alert-danger {
+    background: rgba(220, 53, 69, 0.2);
+    border-color: var(--danger-color);
+    color: #ff8a95;
+}
+
+.alert-warning {
+    background: rgba(255, 193, 7, 0.2);
+    border-color: var(--warning-color);
+    color: #ffd966;
+}
+
+.alert-info {
+    background: rgba(13, 202, 240, 0.2);
+    border-color: var(--info-color);
+    color: #7ee8ff;
+}
+
+/* Modal */
+.modal-content {
+    border-radius: 15px;
+    border: 2px solid rgba(13, 110, 253, 0.3);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Spinner */
+.spinner-border {
+    width: 3rem;
+    height: 3rem;
+    border-width: 0.3em;
+}
+
+/* Footer */
+footer {
+    border-top: 2px solid var(--border-glow);
+    background: rgba(10, 14, 39, 0.95);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-section {
+        padding-bottom: 50px;
+    }
+    
+    .display-1 {
+        font-size: 2.5rem;
+    }
+    
+    .btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+    
+    .gaming-card {
+        margin-bottom: 20px;
+    }
+    
+    .table-responsive {
+        font-size: 0.85rem;
+    }
+    
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .display-1 {
+        font-size: 2rem;
+    }
+    
+    .lead {
+        font-size: 1rem;
+    }
+    
+    .card-body {
+        padding: 1.5rem !important;
+    }
+    
+    h3 {
+        font-size: 1.3rem;
+    }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--dark-bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #0d6efd 0%, #0dcaf0 100%);
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, #0dcaf0 0%, #0d6efd 100%);
+}
+
+/* Animation for success/error messages */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.alert {
+    animation: slideDown 0.5s ease;
+}
+
+/* Glow effect for important elements */
+.text-success {
+    text-shadow: 0 0 10px rgba(25, 135, 84, 0.5);
+}
+
+.text-danger {
+    text-shadow: 0 0 10px rgba(220, 53, 69, 0.5);
+}
+
+.text-warning {
+    text-shadow: 0 0 10px rgba(255, 193, 7, 0.5);
+}
+
+.text-primary {
+    text-shadow: 0 0 10px rgba(13, 110, 253, 0.5);
+}
+
+/* Loading state */
+.loading {
+    position: relative;
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+.loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 30px;
+    height: 30px;
+    margin: -15px 0 0 -15px;
+    border: 3px solid rgba(13, 110, 253, 0.3);
+    border-top-color: var(--primary-color);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
